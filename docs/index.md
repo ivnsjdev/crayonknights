@@ -9,8 +9,8 @@ Your progress is saved on your device. There is no account, no advertising, no a
 and no tracking. An internet connection is only needed for Apple services: in-app
 purchases, and Game Center leaderboards if you are signed in.
 
-- **[Support and FAQ](support/)** — purchases and restoring, stamina, saving and moving
-  progress, leaderboards, reminders, settings, and how to reach us.
+- **[Support and FAQ](support/)** — purchases and restoring, stamina, challenges, saving
+  and moving progress, leaderboards, reminders, settings, and how to reach us.
 - **[Privacy Policy](privacy/)** — what Crayon Knights stores, what it never collects,
   and your rights.
 

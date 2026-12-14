@@ -2,7 +2,7 @@
 
 **Effective date:** 4 December 2026
 
-**Last updated:** 4 December 2026
+**Last updated:** 14 December 2026
 
 ## The short version
 
@@ -30,13 +30,15 @@ iOS's standard app preferences storage. We never receive it.
 
 | What Crayon Knights stores | Primary storage | Sent automatically to us? |
 | --- | --- | --- |
-| Levels cleared, best levels, checkpoints, and the difficulty you chose | On your device | No |
+| Levels cleared, best levels, checkpoints, tower floors, and the difficulty you chose | On your device | No |
 | Crayons, fusions, stickmen, companions, skills, upgrades, and gear you own | On your device | No |
-| Coins, gems, stickers, snips, stamina, daily gift, quest, and Lost & Found progress | On your device | No |
+| Coins, gems, stickers, snips, stamina, daily gift, quest, achievement, and Lost & Found progress | On your device | No |
+| Free Ink Flood and Damage Dash plays left today, and your best score in each | On your device | No |
 | Which cards and packs you own, as last confirmed by the App Store | On your device | No |
 | Tutorials finished, and which doodles and bosses you have already met | On your device | No |
-| Appearance, Sound, Music, Haptics, Keep screen on, and Reminders settings | On your device | No |
+| Appearance, Language, Sound, Music, Haptics, Keep screen on, and Reminders settings | On your device | No |
 | Game speed, autoplay, and automatic companion skill switches | On your device | No |
+| When you last opened the game, used for the welcome-back gift | On your device | No |
 | How many times you have opened the game, used to time an occasional review request | On your device | No |
 
 The app does not transmit any of this information to us or to another company. We do not
@@ -62,8 +64,8 @@ saved as soon as each level ends.
 ## Game Center leaderboards
 
 If you are signed in to Game Center on your device, Crayon Knights posts your best Expert
-level and your best floors in the Crayon Tower, Stickman Tower and Fusion Tower to Game
-Center leaderboards, and shows you the top scores and your rank. Game Center is run by
+level, your best floors in the Crayon Tower, Stickman Tower and Fusion Tower, and your best
+Ink Flood score to Game Center leaderboards, and shows you the top scores and your rank. Game Center is run by
 **Apple**, and your Game Center nickname appears beside your scores as your Game Center
 settings allow. We do not receive your Game Center identity, and we do not run a scores
 server. If you are not signed in, the game works fully and nothing is posted. Apple's

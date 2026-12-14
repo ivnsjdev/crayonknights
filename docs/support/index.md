@@ -1,6 +1,6 @@
 # Crayon Knights Support
 
-**Last updated:** 4 December 2026
+**Last updated:** 14 December 2026
 
 Crayon Knights: Doodle Defense is a tower defense game for iPhone and iPad. Your crayons,
 their stickman allies and your companions defend a ruler on graph paper from waves of
@@ -37,8 +37,10 @@ We aim to reply within 2–3 business days. To help us help you faster, please i
   1.5× coins and XP
 - three towers to climb: the **Crayon Tower**, the **Stickman Tower** and the
   **Fusion Tower**
-- gear, upgrades, weapon awakening, a player level up to 100, a daily gift, daily quests,
-  and a **Lost & Found** box that fills while you are away
+- two challenges, **Ink Flood** and **Damage Dash**, each free to play twice a day
+- gear, upgrades, weapon awakening, a player level up to 100, a daily gift, daily
+  **Quests** and **Achievements**, and a **Lost & Found** box that fills while you are
+  away
 
 ### Which devices and orientations are supported?
 
@@ -97,6 +99,24 @@ costs 5 more. Stamina refills over time, and the VIP and SVIP cards raise how mu
 hold. When there isn't enough, the start button says **Out of stamina** until it refills.
 Turn on **Reminders** in Settings to get a note when it is full.
 
+### What are Ink Flood and Damage Dash?
+
+They are challenges beside the towers on the main menu. **Damage Dash** opens at player
+level 8: you have 60 seconds to hit doodles that never attack and never fall, and the more
+damage you deal, the more coins you earn. **Ink Flood** opens at player level 12: pages come
+one after another with no break and no tape between them, and you score a point for each
+doodle you knock out before the ruler breaks.
+
+Each challenge has 2 free plays a day, which come back at midnight, and needs no stamina.
+Challenges pay coins only: no stickers, XP or gear, and they don't count toward quests or
+achievements.
+
+### I finished an achievement, but got nothing
+
+Achievement rewards wait for you to collect them. Open **Quests** on the main menu, find
+the achievement under **First steps** or **Achievements**, and tap **Claim**. A dot on
+the Quests button means something is ready.
+
 ### Can I move my progress to a new device?
 
 No. Your progress is saved only on the device you play on, and Crayon Knights does not use
@@ -118,8 +138,8 @@ rewards from levels you have already cleared are saved as soon as each level end
 ### How do leaderboards work?
 
 Tap the **Leaderboard** button on the main menu. If you are signed in to Game Center, it
-shows the top scores and your rank for your best Expert level and your best floors in the
-three towers, and posts your scores after each real clear. If you are not signed in, the
+shows the top scores and your rank for your best Expert level, your best floors in the
+three towers and your best Ink Flood score, and posts each new best as you set it. If you are not signed in, the
 game works fully and your own bests still show.
 
 ### Are there ads?
@@ -142,6 +162,8 @@ approval with Ask to Buy or Screen Time.
 Open **Settings** from the main menu.
 
 - **Appearance** — System, Light or Dark. Dark draws the page in chalk on a dark sheet.
+- **Language** — menus, names and descriptions in the game, in any of 32 languages.
+  **Device language** follows your iPhone or iPad.
 - **Sound** — sound effects for battles, upgrades and unlocks
 - **Music** — background music on the main menu
 - **Haptics** — taps and buzzes for battles, upgrades and unlocks
