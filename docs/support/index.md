@@ -94,7 +94,7 @@ Refunds are handled by Apple, not by us. Request one at
 
 ### What is stamina, and why does it say "Out of stamina"?
 
-Starting a run costs 5 stamina and covers five levels; every fifth clear, **Next Level**
+Starting a run costs 5 stamina and covers five levels; every fifth clear, **Next page**
 costs 5 more. Stamina refills over time, and the VIP and SVIP cards raise how much you can
 hold. When there isn't enough, the start button says **Out of stamina** until it refills.
 Turn on **Reminders** in Settings to get a note when it is full.
